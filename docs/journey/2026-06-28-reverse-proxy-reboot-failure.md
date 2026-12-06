@@ -45,9 +45,9 @@ graph TD
     G --> H[Proxy stack is recreated and redeployed]
     H --> I[Nginx Proxy Manager starts cleanly]
 
-    style C fill:#ffcdd2,stroke:#c62828,stroke-width:2px
-    style E fill:#fff3e0,stroke:#e65100,stroke-width:2px
-    style I fill:#c8e6c9,stroke:#2e7d32,stroke-width:2px
+    style C fill:#ffcdd2,stroke:#c62828,stroke-width:2px,color:#111827
+    style E fill:#fff3e0,stroke:#e65100,stroke-width:2px,color:#111827
+    style I fill:#c8e6c9,stroke:#2e7d32,stroke-width:2px,color:#111827
 ```
 
 ## Root cause and fix

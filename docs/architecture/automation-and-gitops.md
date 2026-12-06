@@ -36,7 +36,7 @@ flowchart TB
     Sync --> Deploy["Pull and deploy eligible managed stacks"]
     Deploy --> Validate["Check application behavior and data compatibility"]
 
-    style Risk fill:#fff3e0,stroke:#e65100,stroke-width:2px
+    style Risk fill:#fff3e0,stroke:#e65100,stroke-width:2px,color:#111827
 ```
 
 A merged PR changes the desired state in Git. It is not, by itself, proof that the running application changed. Deployment follows the configured policy for each managed stack, and application validation is a separate step.

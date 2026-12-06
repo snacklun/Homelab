@@ -48,10 +48,10 @@ flowchart LR
     Q -->|Yes| P[Record sent state coherently]
     P --> U[Future runs can suppress duplicate work]
 
-    style R fill:#ffcdd2,stroke:#c62828,stroke-width:2px
-    style M fill:#c8e6c9,stroke:#2e7d32,stroke-width:2px
-    style Q fill:#fff3e0,stroke:#e65100,stroke-width:2px
-    style T fill:#ffcdd2,stroke:#c62828,stroke-width:2px
+    style R fill:#ffcdd2,stroke:#c62828,stroke-width:2px,color:#111827
+    style M fill:#c8e6c9,stroke:#2e7d32,stroke-width:2px,color:#111827
+    style Q fill:#fff3e0,stroke:#e65100,stroke-width:2px,color:#111827
+    style T fill:#ffcdd2,stroke:#c62828,stroke-width:2px,color:#111827
 ```
 
 ## Result and scope
