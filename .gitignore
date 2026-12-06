@@ -1,0 +1,47 @@
+# Secrets and local environment files. These patterns are guardrails, not a scanner.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+id_rsa*
+id_ed25519*
+credentials.json
+secrets.*
+
+# Local configuration, automation caches, and infrastructure state.
+.obsidian/
+.vscode/
+.idea/
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.retry
+__pycache__/
+.venv/
+
+# Operational artifacts, dumps, and backup archives.
+*.log
+*.sql
+*.dump
+*.bak
+*.vma*
+*.pxar*
+*.tar
+*.tar.gz
+*.tar.zst
+*.zip
+backups/
+private/
+
+# Local operating-system and editor files.
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
