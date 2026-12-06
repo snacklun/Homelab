@@ -38,7 +38,7 @@ This is a conceptual relationship map, not a physical topology or proof of prote
 | [Service catalog](docs/services/README.md) | Grouped service references |
 | [Journey](docs/journey/README.md) | Historical DNS, GitOps, and recovery lessons |
 | [Documentation map](docs/README.md) | Public reference areas |
-| [Roadmap](docs/roadmap.md) | Future documentation and learning boundaries |
+| [Low-effort application updates](docs/architecture/automation-and-gitops.md) | GitHub, Renovate, risk-based PR review, and Komodo |
 
 ## Documentation direction
 

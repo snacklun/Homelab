@@ -11,13 +11,12 @@ These reference pages explain the homelab's logical architecture, service roles,
 | [Networking and DNS](architecture/networking-and-dns.md) | Filtering, recursive resolution, failover, and fallback |
 | [Access and security](architecture/access-and-security.md) | Transport, HTTPS routing, authentication, and security principles |
 | [Backup and recovery](architecture/backup-and-recovery.md) | Recovery layers, integrity, isolation, and limits |
-| [Automation and GitOps](architecture/automation-and-gitops.md) | Desired state, deployment workflow, updates, and durable data |
+| [Automation and GitOps](architecture/automation-and-gitops.md) | GitHub, Renovate, risk-based PR review, and Komodo deployment |
 
 ## Services and journey
 
 - [Service catalog](services/README.md) — grouped references for the documented workload catalog.
 - [Journey](journey/README.md) — historical stories about DNS resilience, stateful GitOps, and recovery.
-- [Roadmap](roadmap.md) — future guides and learning documentation.
 
 Architecture owns system-wide relationships; service pages own service roles; journey articles are historical accounts, not procedures. Planned work and unknowns retain their qualifications.
 
